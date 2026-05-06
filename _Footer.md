@@ -1,0 +1,1 @@
+[Website](https://zephyr.prismo-studios.dev) · [Docs](https://docs.zephyr.prismo-studios.dev) · [Releases](https://github.com/Prismo-Studio/Zephyr/releases) · [Discord](https://discord.gg/uTga4VJvHT) · Released under GPL-3.0 · © Prismo Studios
