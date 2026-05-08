@@ -22,6 +22,7 @@ Browsing Thunderstore and CurseForge, switching profiles, the config editor, sha
 
 - [[Browsing mods|Browsing-Mods]]
 - [[Managing installed mods|Managing-Mods]]
+- [[Publishing your mod|Publishing-Mods]]
 - [[Profiles]]
 - [[Modpacks]]
 - [[Config editor|Config-Editor]]

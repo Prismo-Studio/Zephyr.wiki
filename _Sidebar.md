@@ -8,6 +8,7 @@
 **Using Zephyr**
 - [[Browsing mods|Browsing-Mods]]
 - [[Managing installed mods|Managing-Mods]]
+- [[Publishing your mod|Publishing-Mods]]
 - [[Profiles]]
 - [[Modpacks]]
 - [[Config editor|Config-Editor]]
