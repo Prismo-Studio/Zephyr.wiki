@@ -1,11 +1,17 @@
 **[Home](Home)**
 
-**Getting started**
+<details open>
+<summary><b>Getting started</b></summary>
+
 - [[Install Zephyr|Install-Zephyr]]
 - [[Your first game|Your-First-Game]]
 - [[Core concepts|Core-Concepts]]
 
-**Using Zephyr**
+</details>
+
+<details>
+<summary><b>Using Zephyr</b></summary>
+
 - [[Browsing mods|Browsing-Mods]]
 - [[Managing installed mods|Managing-Mods]]
 - [[Publishing your mod|Publishing-Mods]]
@@ -16,7 +22,11 @@
 - [[Themes & appearance|Themes-and-Appearance]]
 - [[Languages]]
 
-**Randomizer**
+</details>
+
+<details>
+<summary><b>Randomizer</b></summary>
+
 - [[What it is|Randomizer-Overview]]
 - [[Installing the runtime|Installing-the-Runtime]]
 - [[Building a YAML|Building-a-YAML]]
@@ -25,12 +35,22 @@
 - [[Joining as a client|Joining-as-a-Client]]
 - [[Troubleshooting|Randomizer-Troubleshooting]]
 
-**Reference**
+</details>
+
+<details>
+<summary><b>Reference</b></summary>
+
 - [[Data locations|Data-Locations]]
 - [[Keyboard shortcuts|Keyboard-Shortcuts]]
 - [[Gamepad navigation|Gamepad-Navigation]]
 - [[Privacy & telemetry|Privacy-and-Telemetry]]
 
-**Contributing**
+</details>
+
+<details>
+<summary><b>Contributing</b></summary>
+
 - [[Building from source|Building-from-Source]]
 - [[Translations]]
+
+</details>
