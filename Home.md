@@ -28,6 +28,7 @@ Browsing Thunderstore and CurseForge, switching profiles, the config editor, sha
 - [[Config editor|Config-Editor]]
 - [[Cloud sync|Cloud-Sync]]
 - [[Themes & appearance|Themes-and-Appearance]]
+- [[Plugins]]
 - [[Languages]]
 
 ## Randomizer
