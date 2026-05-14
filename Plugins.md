@@ -15,6 +15,8 @@ Themes restyle Zephyr. Features are **real apps** — you write Svelte 5, build 
 
 ## Installing a plugin from the registry
 
+![Plugins page](images/plugin_page.png)
+
 1. Open the **Plugins** page in Zephyr.
 2. Browse the community sections. Click **Install** on the card.
 3. Features get a new sidebar item; themes can be picked in **Settings → Appearance**.
@@ -44,6 +46,8 @@ It scaffolds `themes/<slug>/` or `features/<slug>/` with a working starter you c
 ### Live preview in Zephyr (Dev Mode)
 
 You don't need to publish a PR to test. In Zephyr:
+
+![Load plugin button](images/button_load_plugin.png)
 
 1. **Plugins → Dev Mode → Load plugin**
 2. Pick your `features/<slug>/` (or `themes/<slug>/`) folder
