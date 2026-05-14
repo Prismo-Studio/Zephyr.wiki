@@ -115,8 +115,6 @@ PRs welcome. Please:
 - For UI changes, attach before/after screenshots in the PR description.
 - One feature/fix per PR, easier to review.
 
-Issues to start with are tagged [`good first issue`](https://github.com/Prismo-Studio/Zephyr/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
-
 ## License
 
 Zephyr is GPL-3.0. Forks and modified versions must keep the same license. The bundled Archipelago runtime is MIT-licensed independently.
