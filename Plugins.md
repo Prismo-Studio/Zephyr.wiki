@@ -1,6 +1,6 @@
 # Plugins
 
-Zephyr ships with a community plugin system. Plugins live in a separate repo — **[Zephyr-plugin](https://github.com/Prismo-Studio/Zephyr-plugin)** — and Zephyr fetches the registry from there on demand.
+Zephyr ships with a community plugin system. Plugins live in a separate repo, **[Zephyr-plugin](https://github.com/Prismo-Studio/Zephyr-plugin)**, and Zephyr fetches the registry from there on demand.
 
 There are four plugin types:
 
@@ -11,7 +11,7 @@ There are four plugin types:
 | **Game** | A new game definition Zephyr can target. | `game.json` |
 | **Mod** | A downloadable mod for a registered game (see [Publishing your mod](Publishing-Mods)). | manifest only |
 
-Themes restyle Zephyr. Features are **real apps** — you write Svelte 5, build to a single HTML file, and Zephyr loads it in a sandboxed iframe with a postMessage bridge for host capabilities.
+Themes restyle Zephyr. Features are **real apps**: you write Svelte 5, build to a single HTML file, and Zephyr loads it in a sandboxed iframe with a postMessage bridge for host capabilities.
 
 ## Installing a plugin from the registry
 
@@ -22,7 +22,7 @@ Themes restyle Zephyr. Features are **real apps** — you write Svelte 5, build 
 3. Features get a new sidebar item; themes can be picked in **Settings → Appearance**.
 4. Uninstall any time from the same page.
 
-Click **Refresh registry** if a freshly published plugin doesn't appear — the CDN refreshes within a few minutes.
+Click **Refresh registry** if a freshly published plugin doesn't appear. The CDN refreshes within a few minutes.
 
 ## Writing a plugin
 
@@ -37,7 +37,7 @@ pnpm new-plugin    # interactive wizard
 
 The wizard asks for:
 
-- **Type** — `Theme` (CSS only) or `Feature` (full Svelte app)
+- **Type**: `Theme` (CSS only) or `Feature` (full Svelte app)
 - **Display name**, **slug** (folder name), **author** (GitHub username), **description**
 - **Sidebar label** (features only, max 18 chars)
 
@@ -51,8 +51,8 @@ You don't need to publish a PR to test. In Zephyr:
 
 1. **Plugins → Dev Mode → Load plugin**
 2. Pick your `features/<slug>/` (or `themes/<slug>/`) folder
-3. For features: `pnpm dev` inside the folder — Vite watches, Zephyr's filesystem watcher reloads the iframe on every save
-4. For themes: edit `theme.css` — Zephyr re-injects it automatically
+3. For features: `pnpm dev` inside the folder. Vite watches, Zephyr's filesystem watcher reloads the iframe on every save
+4. For themes: edit `theme.css`. Zephyr re-injects it automatically
 
 A purple **DEV** badge appears on the card so you know it's loaded from disk rather than the registry.
 
@@ -74,9 +74,9 @@ Every feature plugin imports `@zephyr-plugin/sdk` (set up automatically by the w
 
 Available components: `Toggle`, `Select`, `Button`, `Card`, `Row`, `StatusPill`, `StatCard`.
 
-Import `@zephyr-plugin/sdk/tokens.css` to inherit Zephyr's color tokens — your plugin will track the user's active theme automatically.
+Import `@zephyr-plugin/sdk/tokens.css` to inherit Zephyr's color tokens. Your plugin will track the user's active theme automatically.
 
-### Host bridge — `zephyr.*`
+### Host bridge: `zephyr.*`
 
 ```ts
 import { zephyr } from '@zephyr-plugin/sdk';
@@ -106,7 +106,7 @@ Everything is per-plugin. A plugin **cannot** read another plugin's storage, wri
 
 The iframe is a normal web context with these permissions enabled:
 
-- `fetch()` and `WebSocket` to any server (no CORS bypass — same rules as a browser)
+- `fetch()` and `WebSocket` to any server (no CORS bypass, same rules as a browser)
 - `getDisplayMedia` for screen recording, `getUserMedia` for mic/camera
 - `IndexedDB`, `localStorage`, `canvas`, `Web Audio`, `WebGL`
 - Single-file HTML bundles up to ~10 MB
@@ -135,7 +135,7 @@ The iframe is a normal web context with these permissions enabled:
 | `package.sha256` | yes | mods | SHA-256 of the archive. |
 | `game` | yes | mods | slug of the target game. |
 
-### Example — feature manifest
+### Example feature manifest
 
 ```json
 {
@@ -155,7 +155,7 @@ The iframe is a normal web context with these permissions enabled:
 ## Publishing a plugin
 
 1. Open a PR against [Zephyr-plugin](https://github.com/Prismo-Studio/Zephyr-plugin) adding your folder under `features/`, `themes/`, `games/`, or `mods/`.
-2. For features: commit your built `dist/index.html` along with the source — the registry build does not run plugin builds.
+2. For features: commit your built `dist/index.html` along with the source. The registry build does not run plugin builds.
 3. CI regenerates `registry.json` after merge.
 4. Within ~5 minutes (CDN refresh) the plugin appears in every Zephyr install's plugin browser.
 
